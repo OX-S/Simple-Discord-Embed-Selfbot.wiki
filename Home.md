@@ -21,3 +21,4 @@ Finally to run the bot navigate your command prompt to the directory the main.py
 ### Using the bot:
 Simply send whatever you want to send as an embed in any channel or dm on discord except add a "!e" infront of it i.e. "!e test message"
 The bot should just automatically replace your message with the embed if the channel permissions allow embeds.
+![](https://prnt.sc/tiqxcc)
